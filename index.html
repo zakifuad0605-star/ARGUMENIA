@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARGUMENIA | Media Pembelajaran Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ARGUMENIA<span>.</span></div>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#materi">Materi</a>
+        <a href="#inspirasi">Inspirasi</a>
+        <a href="#menulis">Ruang Menulis</a>
+        <a href="#kuis">Kuis</a>
+        <a href="#dashboard-guru" id="navGuru" class="hidden">Dashboard Guru</a>
+    </nav>
+
+    <div class="header-actions">
+        <span id="userBadge" class="user-badge hidden"></span>
+        <button id="btnAuth" class="nav-button" onclick="bukaModalAuth()">Masuk / Daftar</button>
+        <button id="btnLogout" class="nav-button secondary-btn hidden" onclick="keluarAkun()">Keluar</button>
+    </div>
+</header>
+
+<!-- BERANDA -->
+<section class="hero" id="beranda">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-content reveal">
+        <p class="tag">✨ MEDIA PEMBELAJARAN BAHASA INDONESIA · KELAS XI SMA</p>
+        <h1>
+            Berani Berpendapat,<br>
+            <span class="gradient-text">Kreatif dalam Menulis.</span>
+        </h1>
+        <p class="description">
+            Temukan ide, susun alasan, dan ubah pendapatmu menjadi teks argumentasi yang meyakinkan di <strong>ARGUMENIA</strong>.
+        </p>
+        <div class="hero-buttons">
+            <a href="#inspirasi" class="main-button">Mulai Pembelajaran →</a>
+            <a href="#kuis" class="secondary-btn">Coba Kuis ⚡</a>
+        </div>
+    </div>
+
+    <div class="hero-image reveal">
+        <div class="paper">
+            <span class="paper-pill">RUANG GAGASAN</span>
+            <div class="pencil">✎</div>
+            <h2>Bisa menjadi<br><i>tulisan hebat.</i></h2>
+            <hr>
+            <small>IDE · FAKTA · ARGUMEN</small>
+        </div>
+    </div>
+</section>
+
+<!-- MATERI -->
+<section class="section" id="materi">
+    <div class="reveal">
+        <p class="tag tag-coral">01 — PELAJARI MATERI</p>
+        <h2>Kenali Teks Argumentasi</h2>
+    </div>
+
+    <div class="cards">
+        <article class="card card-emerald reveal">
+            <div class="icon-box">📖</div>
+            <h3>Pengertian</h3>
+            <p>Teks argumentasi merupakan teks yang berisi pendapat penulis disertai alasan, fakta, dan bukti untuk meyakinkan pembaca.</p>
+        </article>
+        <article class="card card-sky reveal">
+            <div class="icon-box">🎯</div>
+            <h3>Tujuan</h3>
+            <p>Meyakinkan pembaca agar memahami dan menerima suatu pendapat melalui alasan yang logis dan dapat dipertanggungjawabkan.</p>
+        </article>
+        <article class="card card-gold reveal">
+            <div class="icon-box">⭐</div>
+            <h3>Ciri-ciri</h3>
+            <p>Memuat pendapat, fakta yang relevan, alasan logis, bukti pendukung, serta menggunakan bahasa yang objektif.</p>
+        </article>
+    </div>
+
+    <h2 class="reveal">Struktur Teks Argumentasi</h2>
+    <div class="cards">
+        <article class="card card-coral reveal">
+            <div class="step-badge">01</div>
+            <h3>Tesis</h3>
+            <p>Pengenalan isu dan pernyataan pendapat utama penulis yang akan dibuktikan dalam teks.</p>
+        </article>
+        <article class="card card-lavender reveal">
+            <div class="step-badge">02</div>
+            <h3>Rangkaian Argumen</h3>
+            <p>Berisi alasan, data, fakta, contoh konkret, serta bukti pendukung untuk memperkuat tesis.</p>
+        </article>
+        <article class="card card-emerald reveal">
+            <div class="step-badge">03</div>
+            <h3>Penegasan Ulang</h3>
+            <p>Penguatan kembali pendapat utama atau simpulan akhir berdasarkan argumen yang telah disampaikan.</p>
+        </article>
+    </div>
+
+    <h2 class="reveal">Kaidah Kebahasaan</h2>
+    <div class="cards">
+        <article class="card card-sky reveal">
+            <div class="icon-box">🔗</div>
+            <h3>Konjungsi Kausalitas</h3>
+            <p>Kata hubung sebab-akibat seperti <i>karena, sebab, oleh karena itu, akibatnya, sehingga</i>.</p>
+        </article>
+        <article class="card card-gold reveal">
+            <div class="icon-box">💭</div>
+            <h3>Verba Mental</h3>
+            <p>Kata kerja yang menggambarkan respons atau pendapat seperti <i>meyakini, menilai, berpendapat, memandang</i>.</p>
+        </article>
+        <article class="card card-coral reveal">
+            <div class="icon-box">📊</div>
+            <h3>Data &amp; Fakta</h3>
+            <p>Pernyataan objektif berupa angka, hasil penelitian, atau peristiwa nyata yang dapat diverifikasi kebenarannya.</p>
+        </article>
+    </div>
+</section>
+
+<!-- INSPIRASI -->
+<section class="section inspiration" id="inspirasi">
+    <div class="reveal">
+        <p class="tag tag-sky">02 — TEMUKAN IDEMU</p>
+        <h2>Mulai dari Hal yang Kamu Sukai</h2>
+        <p>Klik salah satu kartu warna-warni di bawah ini untuk langsung mengisi topik di Laboratorium Menulis.</p>
+    </div>
+
+    <div class="cards grid-2">
+        <button type="button" class="topic topic-1 reveal" onclick="pilihTopik(this)">
+            Media Sosial
+            <p>Apakah media sosial perlu dibatasi bagi pelajar?</p>
+        </button>
+        <button type="button" class="topic topic-2 reveal" onclick="pilihTopik(this)">
+            Pendidikan
+            <p>Apakah pekerjaan rumah masih diperlukan?</p>
+        </button>
+        <button type="button" class="topic topic-3 reveal" onclick="pilihTopik(this)">
+            Lingkungan
+            <p>Apakah sekolah perlu mengurangi sampah plastik?</p>
+        </button>
+        <button type="button" class="topic topic-4 reveal" onclick="pilihTopik(this)">
+            Teknologi
+            <p>Apakah AI membantu kegiatan belajar siswa?</p>
+        </button>
+    </div>
+</section>
+
+<!-- LABORATORIUM MENULIS -->
+<section class="section" id="menulis">
+    <div class="reveal">
+        <p class="tag tag-emerald">03 — LABORATORIUM MENULIS</p>
+        <h2>Saatnya Menghasilkan Karya!</h2>
+        <p>Tuangkan gagasanmu melalui tiga bagian berikut. Masuk sebagai siswa agar karyamu tercatat di Dashboard Guru.</p>
+    </div>
+
+    <div class="writing-box reveal">
+        <label for="nama">Nama siswa</label>
+        <input id="nama" placeholder="Masukkan namamu">
+
+        <label for="kelas">Kelas</label>
+        <input id="kelas" placeholder="Contoh: XI-A">
+
+        <label for="topik">Topik tulisan</label>
+        <input id="topik" placeholder="Tuliskan topik pilihanmu">
+
+        <label for="tesis">1. Tesis</label>
+        <textarea id="tesis" placeholder="Tuliskan pendapat utamamu..."></textarea>
+
+        <label for="argumen">2. Rangkaian Argumen</label>
+        <textarea id="argumen" placeholder="Tuliskan alasan, contoh, dan fakta pendukung..."></textarea>
+
+        <label for="penegasan">3. Penegasan Ulang</label>
+        <textarea id="penegasan" placeholder="Tuliskan simpulanmu..."></textarea>
+
+        <p id="jumlahKata">0 kata telah ditulis</p>
+
+        <div class="btn-group">
+            <button type="button" class="main-button" onclick="simpanTulisan()">Simpan &amp; Kirim Karya ✓</button>
+            <button type="button" class="secondary-btn" onclick="unduhTxt()">Unduh .TXT ↓</button>
+        </div>
+
+        <p id="status"></p>
+    </div>
+
+    <div id="riwayatSiswaBox" class="writing-box hidden reveal" style="margin-top: 30px; max-width: 100%;">
+        <h3>Riwayat Karya Saya</h3>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tanggal</th>
+                        <th>Topik</th>
+                        <th>Kata</th>
+                        <th>Nilai</th>
+                        <th>Catatan Guru</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelRiwayatSiswa"></tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- KUIS OTOMATIS -->
+<section class="section challenge" id="kuis">
+    <div class="reveal">
+        <p class="tag tag-coral">04 — TANTANGAN BELAJAR</p>
+        <h2>Kuis Fakta, Opini &amp; Struktur Argumentasi</h2>
+        <p>Jawab 5 pertanyaan berikut untuk mendapatkan nilai otomatis.</p>
+    </div>
+
+    <div class="writing-box quiz-box reveal" id="quizContainer"></div>
+</section>
+
+<!-- DASHBOARD GURU -->
+<section class="section inspiration hidden" id="dashboard-guru">
+    <p class="tag tag-lavender">05 — PANEL GURU</p>
+    <div class="dashboard-header">
+        <div>
+            <h2>Dashboard Pemeriksaan Karya Siswa</h2>
+            <p>Pantau kiriman teks argumentasi siswa, berikan nilai, dan tambahkan umpan balik.</p>
+        </div>
+        <button type="button" class="main-button" onclick="exportCSV()">Export Rekap CSV ↓</button>
+    </div>
+
+    <div class="stats-grid">
+        <div class="card card-emerald stat-card">
+            <small>Total Karya Masuk</small>
+            <h3 id="statTotalKarya">0</h3>
+        </div>
+        <div class="card card-sky stat-card">
+            <small>Sudah Dinilai</small>
+            <h3 id="statSudahDinilai">0</h3>
+        </div>
+        <div class="card card-gold stat-card">
+            <small>Rata-rata Nilai Kuis</small>
+            <h3 id="statRataKuis">-</h3>
+        </div>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Tanggal</th>
+                    <th>Nama &amp; Kelas</th>
+                    <th>Topik</th>
+                    <th>Kata</th>
+                    <th>Nilai</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tabelGuru"></tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <h2>ARGUMENIA<span>.</span></h2>
+    <p>Berani Berpendapat, Kreatif dalam Menulis.</p>
+    <p>Media Pembelajaran Bahasa Indonesia Kelas XI SMA</p>
+</footer>
+
+<!-- MODAL LOGIN & DAFTAR -->
+<div id="modalAuth" class="modal hidden">
+    <div class="modal-content">
+        <button type="button" class="close-modal" onclick="tutupModalAuth()">×</button>
+        <div class="tab-buttons">
+            <button type="button" id="tabLogin" class="active" onclick="gantiTabAuth('login')">Masuk</button>
+            <button type="button" id="tabRegister" onclick="gantiTabAuth('register')">Daftar Akun</button>
+        </div>
+
+        <form id="formLogin" onsubmit="prosesLogin(event)">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" required placeholder="contoh@argumenia.sch.id">
+            <label for="loginPassword">Kata Sandi</label>
+            <input type="password" id="loginPassword" required placeholder="Masukkan kata sandi">
+            <button type="submit" class="main-button full-btn">Masuk</button>
+            <p class="auth-hint">Gunakan akun email yang sudah terdaftar di ARGUMENIA.<br>Untuk akses Dashboard Guru, ubah kolom <b>role</b> menjadi <b>guru</b> di tabel <b>profiles</b>.</p>
+        </form>
+
+        <form id="formRegister" class="hidden" onsubmit="prosesRegister(event)">
+            <label for="regNama">Nama Lengkap</label>
+            <input type="text" id="regNama" required placeholder="Nama lengkapmu">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" required placeholder="email@sekolah.sch.id">
+            <label for="regPassword">Kata Sandi</label>
+            <input type="password" id="regPassword" required minlength="6" placeholder="Minimal 6 karakter">
+            <label for="regRole">Daftar sebagai</label>
+            <select id="regRole">
+                <option value="siswa">Siswa</option>
+                <option value="guru">Guru</option>
+            </select>
+            <label for="regKelas">Kelas (khusus siswa)</label>
+            <input type="text" id="regKelas" placeholder="Contoh: XI-A">
+            <button type="submit" class="main-button full-btn">Buat Akun</button>
+        </form>
+        <p id="authError" class="error-text"></p>
+    </div>
+</div>
+
+<!-- MODAL DETAIL & PENILAIAN GURU -->
+<div id="modalNilai" class="modal hidden">
+    <div class="modal-content modal-lg">
+        <button type="button" class="close-modal" onclick="tutupModalNilai()">×</button>
+        <h3>Periksa Karya Siswa</h3>
+        <div id="detailKaryaGuru" class="detail-box"></div>
+        <form onsubmit="simpanPenilaianGuru(event)">
+            <input type="hidden" id="nilaiKaryaId">
+            <label for="inputNilai">Nilai (0 - 100)</label>
+            <input type="number" id="inputNilai" min="0" max="100" required>
+            <label for="inputCatatan">Catatan / Umpan Balik Guru</label>
+            <textarea id="inputCatatan" placeholder="Berikan saran perbaikan struktur, argumen, atau kebahasaan..."></textarea>
+            <button type="submit" class="main-button full-btn">Simpan Penilaian</button>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
