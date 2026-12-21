@@ -2,7 +2,7 @@
 // INISIALISASI SUPABASE ARGUMENIA
 // ===================================================
 const SUPABASE_URL = "https://pbbysketvopmfifppmbk.supabase.co";
-const SUPABASE_ANON_KEY = "TEMPEL_PUBLISHABLE_KEY_KAMU_DI_SINI";
+const SUPABASE_ANON_KEY = "sb_publishable_2aNODzMbnhLQUKug8CboQw_Q6-Ltlxr";
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
